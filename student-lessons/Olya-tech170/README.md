@@ -14,7 +14,9 @@ You should be able to
 
 ## Get the files for this class
 
-Open this lesson’s folder in the course materials. Check that it contains `README.md`, `demo.py`, `titanic.csv`, and `requirements.txt`. Keep `demo.py` and `titanic.csv` together because the script looks for the CSV beside it.
+**[Download the lesson files (ZIP)](https://github.com/EdenHeilprin/technion-096609-python-ai/raw/refs/heads/main/student-lessons/Olya-tech170/pandas-lesson-files.zip)**
+
+Extract the ZIP and open the `Olya-tech170` folder in VS Code. It contains `demo.py`, `titanic.csv`, and `requirements.txt`. Keep `demo.py` and `titanic.csv` together because the script looks for the CSV beside it.
 
 ## Get ready
 
